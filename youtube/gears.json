@@ -31,9 +31,9 @@
     "voice": "This is a rack and pinion. The round gear is the pinion, the straight one is the rack. The pinion turns, and the rack slides. The angle of the pinion sets the position of the rack. Many cars steer this way."
   },
   {
-    "film": "films/planetary.mp4",
-    "title": "Planetary Gear | Robotics in Motion",
-    "description": "Sun gear with 12 teeth, three planets, and a ring with 36 teeth that stands still. The carrier turns four times slower than the sun, in the same direction.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "film": "films/planetary_cases.mp4",
+    "title": "Planetary Gear: One Gear, Three Ratios | Robotics in Motion",
+    "description": "A planetary gear has three parts that can turn: sun (12 teeth), carrier and ring (36 teeth). Which one you hold decides what the gear does.\n\nRing held, sun drives: the carrier turns, 4 : 1, same direction\nCarrier held, sun drives: the ring turns, 3 : 1, backwards\nSun held, ring drives: the carrier turns, 1.33 : 1, same direction\n\nOrange drives, yellow is driven, steel is held. Classic automatic gearboxes change gear this way: brakes and clutches hold or connect different parts.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "planetary gear",
       "epicyclic gear",
@@ -44,7 +44,16 @@
       "robotics in motion"
     ],
     "privacy": "public",
-    "voice": "This is a planetary gear. The sun in the middle drives three planets. They roll inside a ring that stands still, and take the carrier with them. The carrier turns four times slower than the sun. Three planets share the load, so the gear can be small and strong."
+    "voice": [
+      "This is a planetary gear. Hold the ring, and drive the sun. The carrier turns, four times slower.",
+      "Now hold the carrier. The planets only spin in place. And the ring turns backwards, three times slower.",
+      "Now hold the sun, and drive the ring. The carrier follows, a little slower. One gear, three ratios."
+    ],
+    "at": [
+      0,
+      8,
+      16
+    ]
   },
   {
     "film": "films/bevel.mp4",
@@ -79,9 +88,9 @@
     "voice": "This is a worm gear. One turn of the worm moves the wheel by just one tooth. The wheel has thirty-six teeth, so it turns thirty-six times slower. The thread is very flat. So the worm can turn the wheel, but friction normally stops the wheel from turning the worm."
   },
   {
-    "film": "films/harmonic.mp4",
-    "title": "Harmonic Drive (Strain Wave Gear) | Robotics in Motion",
-    "description": "An oval presses a thin toothed ring with 40 teeth into a stiff ring with 42 teeth. After one turn of the oval, the thin ring has moved back by two teeth: 20 to 1. Real drives have many more teeth and higher ratios. This principle is used in the joints of many robot arms.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "film": "films/harmonic_cases.mp4",
+    "title": "Harmonic Drive (Strain Wave Gear): One Gear, Three Ratios | Robotics in Motion",
+    "description": "In a harmonic drive, an oval presses a thin toothed ring (40 teeth) into an outer ring (42 teeth). Which part you hold decides what the gear does.\n\nOuter ring held, oval drives: the thin ring turns, 20 : 1, backwards\nThin ring held, oval drives: the outer ring turns, 21 : 1, same direction\nOval held, thin ring drives: the outer ring turns, 1.05 : 1, same direction\n\nOrange drives, yellow is driven, steel is held. Real drives have many more teeth and higher ratios. This principle is used in the joints of many robot arms.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "harmonic drive",
       "strain wave gear",
@@ -93,6 +102,15 @@
       "robotics in motion"
     ],
     "privacy": "public",
-    "voice": "This is a harmonic drive. An oval bends a thin ring, and presses its teeth into a stiff outer ring. The thin ring has forty teeth, the outer ring forty-two. So after each turn of the oval, the thin ring is two teeth behind. That makes twenty to one, with hardly any play. Many robot arms use it in their joints."
+    "voice": [
+      "This is a harmonic drive. Hold the outer ring, and turn the oval. The thin ring creeps backwards, twenty times slower.",
+      "Now hold the thin ring, and turn the oval again. This time the outer ring moves. It creeps forward, twenty-one times slower.",
+      "Now hold the oval, and drive the thin ring. The outer ring follows, almost as fast. One gear, three ratios."
+    ],
+    "at": [
+      0,
+      8.4,
+      17.8
+    ]
   }
 ]

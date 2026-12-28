@@ -19,7 +19,7 @@ The films are on YouTube: https://www.youtube.com/@KeyanZahedi
 |---|---|---|
 | Spur gears | 2 : 1 | `gears/spur.py` |
 | Rack and pinion | turning becomes sliding | `gears/rack.py` |
-| Planetary gear | 4 : 1 | `gears/planetary.py` |
+| Planetary gear | 4 : 1, 3 : 1 backwards, 1.33 : 1 | `gears/planetary_cases.py` (one case only: `gears/planetary.py`) |
 | Bevel gears | 2 : 1 | `gears/bevel.py` |
 | Worm gear | 36 : 1 | `gears/worm.py` |
 | Harmonic drive | 20 : 1 | `gears/harmonic.py` |
@@ -49,6 +49,7 @@ On a Mac with Blender in the Applications folder, `BLENDER=...` is not needed. P
 - `motion/look.py`: what all films share, such as materials, light, camera, arrows and words
 - `motion/render.py`, `motion/film.sh`: render pictures and films
 - `motion/teeth.py`, `motion/gears.py`: calculated tooth shapes. `motion/check_teeth.py` and `motion/check_gears.py` test whether teeth cut into each other
+- `motion/cases.py`: for films that show the same gear several times, each time with another part held
 - `joints/`, `gears/`: one script per film. `build(film)` makes the parts and returns `pose(t)`, which puts them where they belong at the time `t`
 - `youtube/`: titles, descriptions and tags of the videos, the spoken texts, and the scripts that add the voice ([Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)) and upload them
 
