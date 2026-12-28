@@ -46,7 +46,7 @@ def login():
     t = tokens(client_id=k["client_id"], client_secret=k["client_secret"], code=got["code"], code_verifier=proof, grant_type="authorization_code", redirect_uri=back); save(TOKEN, {"refresh_token": t["refresh_token"]}); print("Signed in.")
 
 def upload(film, access):
-    path = os.path.join(ROOT, film["film"]); body = {"snippet": {"title": film["title"], "description": film["description"], "tags": film["tags"], "categoryId": "27", "defaultLanguage": "en"}, "status": {"privacyStatus": film["privacy"], "selfDeclaredMadeForKids": False}}      # 27: education
+    path = os.path.join(ROOT, with_voice(film)); body = {"snippet": {"title": film["title"], "description": film["description"], "tags": film["tags"], "categoryId": "27", "defaultLanguage": "en"}, "status": {"privacyStatus": film["privacy"], "selfDeclaredMadeForKids": False}}      # 27: education
     r = ask("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(body).encode(), {"Authorization": "Bearer " + access, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(os.path.getsize(path))})
     return json.load(ask(r.headers["Location"], open(path, "rb").read(), {"Authorization": "Bearer " + access, "Content-Type": "video/mp4"}, "PUT"))
 
@@ -58,6 +58,10 @@ def into_playlist(videos, access):
     for v in videos:
         if v not in l["videos"]: call("playlistItems", "snippet", {"snippet": {"playlistId": l["id"], "resourceId": {"kind": "youtube#video", "videoId": v}}}, access); l["videos"].append(v); save(LISTED, l)
     print(f"Playlist: https://www.youtube.com/playlist?list={l['id']}   {len(l['videos'])} films")
+
+def with_voice(film):
+    """The version of a film that speaks (youtube/voice.py), if there is a text for it."""
+    n = os.path.splitext(os.path.basename(film["film"]))[0]; return f"films/voice/{n}-af_heart.mp4" if "voice" in film else film["film"]
 
 def dead_links(films):
     bad = []
@@ -77,7 +81,7 @@ if __name__ == "__main__":
     done = load(DONE, {}); todo = []
     for f in films:
         if o.names and name(f) not in o.names: continue
-        f["privacy"] = o.privacy or f.get("privacy", "public"); there = os.path.exists(os.path.join(ROOT, f["film"])); print(f"{name(f):12} {f['privacy']:9} {f['title']}   " + (f"already uploaded: https://youtu.be/{done[f['film']]}" if f["film"] in done else "ready" if there else "film is missing"))
+        f["privacy"] = o.privacy or f.get("privacy", "public"); there = os.path.exists(os.path.join(ROOT, with_voice(f))); print(f"{name(f):12} {f['privacy']:9} {f['title']}   " + (f"already uploaded: https://youtu.be/{done[f['film']]}" if f["film"] in done else f"ready: {with_voice(f)}" if there else "film is missing"))
         if there and f["film"] not in done: todo.append(f)
     bad = dead_links(todo)
     for b in bad: print("Link does not work:", b)

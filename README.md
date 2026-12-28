@@ -40,7 +40,7 @@ On a Mac with Blender in the Applications folder, `BLENDER=...` is not needed. P
 - `motion/look.py`: what all films share, such as materials, light, camera, arrows and words
 - `motion/render.py`, `motion/film.sh`: render pictures and films
 - `joints/`: one script per film. `build(film)` makes the parts and returns `pose(t)`, which puts them where they belong at the time `t`
-- `youtube/`: titles, descriptions and tags of the videos, and the script that uploads them
+- `youtube/`: titles, descriptions and tags of the videos, the spoken texts, and the scripts that add the voice ([Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)) and upload them
 
 Colours: orange moves, steel stands still, blue explains.
 

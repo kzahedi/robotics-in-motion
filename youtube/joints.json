@@ -14,7 +14,8 @@
       "mechanical engineering",
       "robotics in motion"
     ],
-    "privacy": "public"
+    "privacy": "public",
+    "voice": "This is a revolute joint. It turns about a single axis, like the hinge of a door. One number says exactly where it is: the angle phi. So it has one degree of freedom. Most joints of industrial robots work this way."
   },
   {
     "film": "films/prismatic.mp4",
