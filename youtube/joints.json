@@ -32,7 +32,8 @@
       "mechanical engineering",
       "robotics in motion"
     ],
-    "privacy": "public"
+    "privacy": "public",
+    "voice": "This is a prismatic joint. It slides along a single axis, like a drawer, and it cannot turn. One number says exactly where it is: the distance d. So it has one degree of freedom. You find it in gantry robots."
   },
   {
     "film": "films/helical.mp4",
@@ -49,7 +50,8 @@
       "mechanical engineering",
       "robotics in motion"
     ],
-    "privacy": "public"
+    "privacy": "public",
+    "voice": "This is a helical joint: a screw in a nut. It turns and slides, but the thread couples the two. Know the angle, and you know the distance. So it has only one degree of freedom. Here, one full turn moves it by twenty millimeters."
   },
   {
     "film": "films/cylindrical.mp4",
@@ -64,7 +66,8 @@
       "mechanical engineering",
       "robotics in motion"
     ],
-    "privacy": "public"
+    "privacy": "public",
+    "voice": "This is a cylindrical joint. It turns about an axis. And it slides along the same axis. The two are independent: it can turn without sliding, slide without turning, or do both at once. So it takes two numbers to say where it is, the angle phi and the distance d. That makes two degrees of freedom."
   },
   {
     "film": "films/spherical.mp4",
@@ -81,7 +84,8 @@
       "mechanical engineering",
       "robotics in motion"
     ],
-    "privacy": "public"
+    "privacy": "public",
+    "voice": "This is a spherical joint: a ball in a socket. It can lean to one side. It can lean to the other side. And it can turn about its own axis. That makes three rotations, and three degrees of freedom. The ball cannot leave the socket, so it cannot slide in any direction. All three rotations can also happen at once. Your hip works in a similar way."
   },
   {
     "film": "films/planar.mp4",
@@ -96,6 +100,7 @@
       "mechanical engineering",
       "robotics in motion"
     ],
-    "privacy": "public"
+    "privacy": "public",
+    "voice": "This is a planar joint. It slides in one direction, called x. It slides in a second direction, called y. And it turns about the axis that stands upright on the plane. That makes three degrees of freedom. It cannot lift off, and it cannot tilt. All three movements can also happen at once, like a book that you push around on a table."
   }
 ]

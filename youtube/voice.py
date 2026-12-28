@@ -1,6 +1,6 @@
 """Adds a spoken explanation to a film: reads "voice" from a list such as youtube/joints.json and repeats the film's loop until the text is over.
 
-python youtube/voice.py youtube/joints.json revolute [--voice af_heart] [--speed 0.95]     makes films/voice/<name>-<voice>.mp4
+python youtube/voice.py youtube/joints.json revolute [--voice af_heart] [--speed 1.0]     makes films/voice/<name>-<voice>.mp4
 
 Needs ffmpeg and the packages kokoro-onnx and soundfile. The two model files (kokoro-v1.0.onnx, voices-v1.0.bin) come from
 https://github.com/thewh1teagle/kokoro-onnx and are looked for in $KOKORO or ~/.cache/robotics-in-motion/kokoro."""
@@ -17,7 +17,7 @@ def speak(model, text, voice, speed):
     return np.concatenate([np.zeros(int(START * rate)), *parts[:-1]]).astype(np.float32), rate
 
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(); a.add_argument("list"); a.add_argument("name"); a.add_argument("--voice", default="af_heart"); a.add_argument("--speed", type=float, default=.95); o = a.parse_args()
+    a = argparse.ArgumentParser(); a.add_argument("list"); a.add_argument("name"); a.add_argument("--voice", default="af_heart"); a.add_argument("--speed", type=float, default=1.0); o = a.parse_args()
     film = next(f for f in json.load(open(o.list)) if os.path.splitext(os.path.basename(f["film"]))[0] == o.name); source = os.path.join(ROOT, "films", o.name + ".mp4"); out = os.path.join(ROOT, "films/voice"); os.makedirs(out, exist_ok=True); base = f"{out}/{o.name}-{o.voice}"
     s, rate = speak(Kokoro(f"{MODEL}/kokoro-v1.0.onnx", f"{MODEL}/voices-v1.0.bin"), film["voice"], o.voice, o.speed); soundfile.write(base + ".wav", s, rate)
     loop = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", source])); n = math.ceil((len(s) / rate + END) / loop)
