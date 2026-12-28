@@ -4,13 +4,13 @@ import bpy
 from mathutils import Matrix, Vector
 PITCH = .2
 
-def screw(f, r, depth, length, z0, around=128, per=26):
-    """A rod with a right-handed thread: its radius follows a helix."""
-    N, V, F = int(length / PITCH * per), [], []
+def screw(f, r, depth, length, z0, around=128):
+    """A rod with a right-handed thread: its radius follows a helix. As many layers per turn as points around, so that the points lie along the thread and its edges are smooth."""
+    N, V, F = round(length / PITCH * around), [], []
     for i in range(N + 1):
-        z = z0 + length * i / N; end = max(0., min(1., (z - z0) / (PITCH * .6), (z0 + length - z) / (PITCH * .6)))
+        z = z0 + PITCH * i / around; end = max(0., min(1., (z - z0) / (PITCH * .6), (z0 + length - z) / (PITCH * .6)))
         for k in range(around): a = tau * k / around; w = (z / PITCH - a / tau) % 1.; q = r - depth + depth * end * min(1., max(0., 1.55 - abs(w - .5) * 5.2)); V.append((q * cos(a), q * sin(a), z))
-    for i in range(N): F += [(i * around + k, i * around + (k + 1) % around, (i + 1) * around + (k + 1) % around, (i + 1) * around + k) for k in range(around)]
+    for i in range(N): F += [t for k in range(around) for a, b, c, d in [(i * around + k, i * around + (k + 1) % around, (i + 1) * around + (k + 1) % around, (i + 1) * around + k)] for t in ((a, b, c), (a, c, d))]
     F += [tuple(reversed(range(around))), tuple(N * around + k for k in range(around))]; m = bpy.data.meshes.new("screw"); m.from_pydata(V, [], F); o = bpy.data.objects.new("screw", m); f.scene.collection.objects.link(o); return f.done(o, f.MOVES, 0)
 
 def build(f):
