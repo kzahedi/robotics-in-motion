@@ -1,0 +1,49 @@
+# Robotics in Motion
+
+The core concepts of robotics as short films, one idea per film. Every film is a small Python script that builds and moves its model in [Blender](https://www.blender.org).
+
+The films are on YouTube: https://www.youtube.com/@KeyanZahedi
+
+## Films
+
+| Film | Degrees of freedom | Script |
+|---|---|---|
+| Revolute joint | 1 | `joints/revolute.py` |
+| Prismatic joint | 1 | `joints/prismatic.py` |
+| Helical joint | 1 | `joints/helical.py` |
+| Cylindrical joint | 2 | `joints/cylindrical.py` |
+| Spherical joint | 3 | `joints/spherical.py` |
+| Planar joint | 3 | `joints/planar.py` |
+
+Gears, sensors, actuators and algorithms are planned, see [PLAN.md](PLAN.md).
+
+## Make a film yourself
+
+You need Blender (made with 5.2), ffmpeg and zsh. Run the commands from this folder.
+
+One picture at 1.3 seconds:
+
+```
+blender -b --factory-startup -P motion/render.py -- joints/revolute.py films/stills --still 1.3
+```
+
+Whole films, as `films/<name>.mp4`:
+
+```
+BLENDER=/path/to/blender zsh motion/film.sh joints/revolute.py joints/planar.py
+```
+
+On a Mac with Blender in the Applications folder, `BLENDER=...` is not needed. Pictures that exist are kept, so you can stop and continue. Add `--look light` to the first command for a light background.
+
+## How it works
+
+- `motion/look.py`: what all films share, such as materials, light, camera, arrows and words
+- `motion/render.py`, `motion/film.sh`: render pictures and films
+- `joints/`: one script per film. `build(film)` makes the parts and returns `pose(t)`, which puts them where they belong at the time `t`
+- `youtube/`: titles, descriptions and tags of the videos, and the script that uploads them
+
+Colours: orange moves, steel stands still, blue explains.
+
+## License
+
+Code: [MIT](LICENSE). Films and texts: [CC BY 4.0](LICENSE-FILMS.md). Author: Keyan Ghazi-Zahedi.

@@ -1,0 +1,7 @@
+films/
+__pycache__/
+.DS_Store
+HANDOVER.md
+
+client*.json
+token.json
