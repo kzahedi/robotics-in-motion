@@ -117,7 +117,7 @@ class Film:
     # ---- Stage
     def stage(self, centre, wide=1.1, high=24, side=-58, shift=-.16, floor=200):
         """Floor, light, sky and camera. centre: what the camera looks at; wide: 1 for something about 3 units high."""
-        sc, L = self.scene, self.L; self.shift = shift; bpy.ops.mesh.primitive_plane_add(size=floor); bpy.context.object.data.materials.append(self.FLOOR); c = Vector(centre)
+        sc, L = self.scene, self.L; self.shift = shift; bpy.ops.mesh.primitive_plane_add(size=floor); bpy.context.object.visible_shadow = False; bpy.context.object.data.materials.append(self.FLOOR); c = Vector(centre)
         cam = bpy.data.cameras.new("camera"); cam.lens, cam.sensor_width, cam.shift_x, cam.clip_start = 60, 36, shift, .05; self.camera = co = bpy.data.objects.new("camera", cam); sc.collection.objects.link(co); sc.camera = co
         g, h = radians(side), radians(high); co.location = c + Vector((cos(g) * cos(h), sin(g) * cos(h), sin(h))) * 10.2 * wide; co.rotation_euler = (c - co.location).to_track_quat("-Z", "Y").to_euler()
         for at, power, size, colour in (((3.5, -4.5, 6.5), 900, 1.6, (1, .95, .88)), ((-.5, -7, 2.5), 320, 4, (.9, .95, 1)), ((-5, -2.5, 4), 260, 4, (.65, .8, 1)), ((-2, 5, 4.5), 600, 2, (1, .86, .7))):

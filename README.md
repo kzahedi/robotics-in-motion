@@ -15,7 +15,16 @@ The films are on YouTube: https://www.youtube.com/@KeyanZahedi
 | Spherical joint | 3 | `joints/spherical.py` |
 | Planar joint | 3 | `joints/planar.py` |
 
-Gears, sensors, actuators and algorithms are planned, see [PLAN.md](PLAN.md).
+| Film | Ratio | Script |
+|---|---|---|
+| Spur gears | 2 : 1 | `gears/spur.py` |
+| Rack and pinion | turning becomes sliding | `gears/rack.py` |
+| Planetary gear | 4 : 1 | `gears/planetary.py` |
+| Bevel gears | 2 : 1 | `gears/bevel.py` |
+| Worm gear | 36 : 1 | `gears/worm.py` |
+| Harmonic drive | 20 : 1 | `gears/harmonic.py` |
+
+Sensors, actuators and algorithms are planned, see [PLAN.md](PLAN.md).
 
 ## Make a film yourself
 
@@ -39,10 +48,11 @@ On a Mac with Blender in the Applications folder, `BLENDER=...` is not needed. P
 
 - `motion/look.py`: what all films share, such as materials, light, camera, arrows and words
 - `motion/render.py`, `motion/film.sh`: render pictures and films
-- `joints/`: one script per film. `build(film)` makes the parts and returns `pose(t)`, which puts them where they belong at the time `t`
+- `motion/teeth.py`, `motion/gears.py`: calculated tooth shapes. `motion/check_teeth.py` and `motion/check_gears.py` test whether teeth cut into each other
+- `joints/`, `gears/`: one script per film. `build(film)` makes the parts and returns `pose(t)`, which puts them where they belong at the time `t`
 - `youtube/`: titles, descriptions and tags of the videos, the spoken texts, and the scripts that add the voice ([Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)) and upload them
 
-Colours: orange moves, steel stands still, blue explains.
+Colours: orange moves, yellow is driven, steel stands still, blue explains.
 
 ## License
 
