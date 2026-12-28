@@ -1,0 +1,316 @@
+[
+  {
+    "film": "films/ultrasonic.mp4",
+    "title": "Ultrasonic Sensor: How It Works | Robotics in Motion",
+    "description": "An ultrasonic sensor sends out a short pulse of sound and waits for the echo. Sound travels about 343 metres per second in air at 20 °C. The time to the wall and back gives the distance: distance = speed x time / 2.\n\nWall at 100 cm: the echo is back after 5.8 milliseconds\nWall at 60 cm: 3.5 milliseconds\n\nThe pulse is shown in blue, the echo in yellow. First you see the sound in space, then a flat cut through it. The sound field is calculated for a small 40 kHz sensor and a smooth wall. It is shown about 900 times slower than in reality, the rings are drawn wider apart than real sound waves, and the sensor is drawn larger.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "ultrasonic sensor",
+      "distance sensor",
+      "time of flight",
+      "echo",
+      "sonar",
+      "robotics",
+      "sensors",
+      "robotics in motion"
+    ],
+    "privacy": "public",
+    "voice": [
+      "An ultrasonic sensor sends out a short pulse of sound. The wall sends back an echo. The time gives the distance.",
+      "Now a flat cut through the sound. The wall is closer, so the echo is back sooner."
+    ],
+    "at": [
+      0,
+      7.6
+    ]
+  },
+  {
+    "film": "films/ultrasonic_tilt.mp4",
+    "title": "Ultrasonic Sensor: Why a Tilted Wall Disappears | Robotics in Motion",
+    "description": "A smooth wall is a mirror for sound. When it is tilted, the echo leaves in another direction, and the sensor hears less of it.\n\n0 degrees: full echo, 60 cm\n15 degrees: 55 % of the echo, 58 cm\n30 degrees: 6 % of the echo, too weak\n60 degrees: the echo misses the sensor\n\nThe sensor of this example needs at least 10 % of the full echo. A more sensitive sensor still measures at larger angles, and a rough wall scatters some sound back.\n\nThe sound field is calculated for a small 40 kHz sensor and a smooth wall. It is shown about 900 times slower than in reality, the rings are drawn wider apart than real sound waves, and the sensors are drawn larger.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "ultrasonic sensor",
+      "distance sensor",
+      "echo",
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "specular reflection",
+      "sensor failure"
+    ],
+    "privacy": "public",
+    "voice": [
+      "A smooth wall is a mirror for sound. Straight ahead, the full echo comes back.",
+      "Tilt the wall a little, and part of the echo is lost.",
+      "At thirty degrees, the echo is too weak. The sensor sees no wall.",
+      "At sixty degrees, the echo misses the sensor completely."
+    ],
+    "at": [
+      0,
+      5.2,
+      10.2,
+      15.2
+    ]
+  },
+  {
+    "film": "films/ultrasonic_two.mp4",
+    "title": "Ultrasonic Sensors: When Two Disturb Each Other (Crosstalk) | Robotics in Motion",
+    "description": "An ultrasonic sensor cannot tell whose sound it hears. Here the second sensor sends a little earlier than the first. Its sound reaches the first sensor before the first sensor's own echo.\n\nTrue distance: 75 cm\nMeasured alone: 75 cm\nMeasured with the second sensor: 48 cm\n\nWhat helps: let the sensors send one after the other.\n\nThe sound field is calculated for a small 40 kHz sensor and a smooth wall. It is shown about 900 times slower than in reality, the rings are drawn wider apart than real sound waves, and the sensors are drawn larger.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "ultrasonic sensor",
+      "distance sensor",
+      "echo",
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "crosstalk",
+      "sensor failure"
+    ],
+    "privacy": "public",
+    "voice": [
+      "Sensor one works alone. Its echo gives the right distance.",
+      "Now sensor two sends a little earlier. Sensor one hears that sound first, and shows a distance that is too short."
+    ],
+    "at": [
+      0,
+      7.3
+    ]
+  },
+  {
+    "film": "films/ultrasonic_early.mp4",
+    "title": "Ultrasonic Sensor: The Echo of an Earlier Pulse | Robotics in Motion",
+    "description": "A sensor that sends too fast mixes up its echoes. The echo of the first pulse comes back after the second pulse has left, and is taken for the echo of the second pulse.\n\nTrue distance: 100 cm\nMeasured with enough waiting time: 100 cm\nMeasured when sending too fast: 35 cm\n\nWhat helps: wait until late echoes are gone before you send again.\n\nThe sound field is calculated for a small 40 kHz sensor and a smooth wall. It is shown about 900 times slower than in reality, the rings are drawn wider apart than real sound waves, and the sensors are drawn larger.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "ultrasonic sensor",
+      "distance sensor",
+      "echo",
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "ghost echo",
+      "sensor failure"
+    ],
+    "privacy": "public",
+    "voice": [
+      "One pulse, and enough time for its echo. The distance is right.",
+      "Now a second pulse leaves too soon. The echo of the first pulse is taken for its echo. The wall seems much too close."
+    ],
+    "at": [
+      0,
+      7.8
+    ]
+  },
+  {
+    "film": "films/laser.mp4",
+    "title": "Laser Distance Sensor: How It Works | Robotics in Motion",
+    "description": "A laser distance sensor sends out a flash of light and measures the time until it comes back: distance = speed x time / 2. Light travels almost 300 million metres per second.\n\nWall at 3.40 m: 22.7 nanoseconds\nWall at 2.00 m: 13.3 nanoseconds\n\nShown about 170 million times slower than in reality.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "laser",
+      "lidar",
+      "time of flight",
+      "distance sensor"
+    ],
+    "privacy": "public",
+    "voice": [
+      "A laser sends out a flash of light, and waits until it comes back. The time gives the distance.",
+      "The wall is closer, so the light is back sooner. We are talking about billionths of a second."
+    ],
+    "at": [
+      0,
+      6.2
+    ]
+  },
+  {
+    "film": "films/lidar_scan.mp4",
+    "title": "LIDAR: How a Turning Laser Draws a Room | Robotics in Motion",
+    "description": "A LIDAR is a laser distance sensor that turns. Each angle with its distance gives one point. 240 points draw the room as the scanner sees it. Behind the boxes there is nothing, because the light does not get there.\n\nThe walls in front are drawn cut off, so that you can look into the room.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "lidar",
+      "laser scanner",
+      "mapping",
+      "point cloud"
+    ],
+    "privacy": "public",
+    "voice": [
+      "A LIDAR is a turning laser. Angle and distance give one point.",
+      "Turn by turn, the points draw the room.",
+      "This is all the robot sees. Behind the boxes, no points."
+    ],
+    "at": [
+      0,
+      4.6,
+      7.7
+    ]
+  },
+  {
+    "film": "films/lidar_early.mp4",
+    "title": "LIDAR: The Echo of an Earlier Flash (Range Ambiguity) | Robotics in Motion",
+    "description": "A LIDAR that sends a flash every 200 nanoseconds can only tell distances up to 30 metres apart. Light from farther away comes back after the next flash has left, and is taken for its echo.\n\nWall at 20 m: measured 20 m\nWall at 40 m: measured 10 m\n\nWhat helps: send less often, or change the time between flashes.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "lidar",
+      "range ambiguity",
+      "sensor failure"
+    ],
+    "privacy": "public",
+    "voice": [
+      "This scanner sends flash after flash. The wall is near, and every echo comes back in time.",
+      "Now the wall is far away. The echo comes back after the next flash has left. Forty metres look like ten."
+    ],
+    "at": [
+      0,
+      6.4
+    ]
+  },
+  {
+    "film": "films/lidar_surfaces.mp4",
+    "title": "LIDAR: Black, Mirrors and Glass | Robotics in Motion",
+    "description": "A LIDAR only measures what sends light back.\n\nWhite wall: scatters light, 2.05 m is right\nBlack: swallows almost all light, no echo\nMirror: sends the light to a box, and the scanner sees that box behind the mirror, 3.55 m\nGlass: lets the light through, and the wall behind it is measured, 3.30 m\n\nReal surfaces lie between these cases: many black things still send enough light back when they are near, and glass sends back a little.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "lidar",
+      "mirror",
+      "glass",
+      "sensor failure"
+    ],
+    "privacy": "public",
+    "voice": [
+      "A white wall scatters the light. The distance is right.",
+      "Black swallows the light. No echo, no wall.",
+      "A mirror sends the light away. The scanner sees a box where there is none.",
+      "Light goes through glass. The scanner only sees the wall behind it."
+    ],
+    "at": [
+      0,
+      5.2,
+      10.2,
+      15.2
+    ]
+  },
+  {
+    "film": "films/encoder.mp4",
+    "title": "Encoder: How a Robot Knows Its Joint Angles | Robotics in Motion",
+    "description": "An encoder measures an angle with a pattern on a disc.\n\nIncremental encoder: 20 lines and two readers give 80 steps per turn, 4.5 degrees each. The readers stand a quarter of a line apart, so the order of their signals tells the direction.\n\nAbsolute encoder: every angle has its own code. This one has 4 tracks and 16 codes, 22.5 degrees each (Gray code: only one track changes at a time). Real encoders have many more.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "encoder",
+      "rotary encoder",
+      "quadrature",
+      "gray code"
+    ],
+    "privacy": "public",
+    "voice": [
+      "Two readers look at the lines on this disc. Every change is one step.",
+      "Turn it back, and the signals change their order. The count goes down.",
+      "This disc needs no counting. Every angle has its own code, even right after switching on."
+    ],
+    "at": [
+      0,
+      5.3,
+      10.0
+    ]
+  },
+  {
+    "film": "films/camera.mp4",
+    "title": "Camera: How a Point in Space Becomes a Pixel | Robotics in Motion",
+    "description": "Light from every point goes in a straight line through one small hole and lands upside down on the picture: u = f · X / Z. A real camera has a lens instead of the hole, but the same formula describes where a point lands.\n\nThe size of the picture is that of the middle of the cube. The distance f is 9.5 mm; it is drawn 100 times larger.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "camera",
+      "pinhole camera",
+      "computer vision"
+    ],
+    "privacy": "public",
+    "voice": [
+      "Light from every point goes straight through one small hole, and lands upside down on the picture.",
+      "The closer the cube, the larger its picture. One picture alone does not tell the distance."
+    ],
+    "at": [
+      0,
+      6.0
+    ]
+  },
+  {
+    "film": "films/dot_grid.mp4",
+    "title": "Infrared Dot Grid: How Structured Light Sees Depth | Robotics in Motion",
+    "description": "A projector throws a grid of infrared dots, and a camera beside it sees them from another place. The nearer a surface, the farther its dots are shifted: depth = f · b / shift. Face recognition in some phones uses infrared dots in this way.\n\nThis example has a regular grid of 459 dots and 84 cm between projector and camera, far more than in a phone, so that the shift can be seen. Real grids are irregular, so that every dot can be recognised. Small picture: what the camera sees. Colours: red is near, blue is far.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "structured light",
+      "infrared",
+      "depth camera",
+      "face recognition"
+    ],
+    "privacy": "public",
+    "voice": [
+      "A projector throws infrared dots. A camera beside it sees them from the side.",
+      "The head comes closer, and its dots shift. The shift gives the depth of every dot."
+    ],
+    "at": [
+      0,
+      5.4
+    ]
+  },
+  {
+    "film": "films/tof_camera.mp4",
+    "title": "Time-of-Flight Camera: Every Pixel Measures Time | Robotics in Motion",
+    "description": "A time-of-flight camera lights up the whole scene at once. Every pixel measures how long its light was on the way, and gets its own depth: depth = speed x time / 2.\n\nBlue: light on its way out. Yellow: light on its way back. Small picture: the depth picture, red is near, blue is far.\n\nThis example has 704 pixels. Many real cameras do not time one flash, but measure the shift of light that quickly gets brighter and darker.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "time of flight",
+      "depth camera",
+      "tof"
+    ],
+    "privacy": "public",
+    "voice": [
+      "One flash lights up the whole scene. The nose sends light back first, the wall last.",
+      "Every pixel measures its own time. Together, they give a picture of depth."
+    ],
+    "at": [
+      0,
+      6.6
+    ]
+  },
+  {
+    "film": "films/autofocus.mp4",
+    "title": "Autofocus: How Phase Detection Finds the Sharp Picture | Robotics in Motion",
+    "description": "The two halves of a lens see the scene from two slightly different places. When the picture is not sharp, their two pictures are shifted. The direction of the shift tells which way the lens has to move, and its size tells how far. So the camera does not have to search.\n\nThe film shows a thin lens and one point of light. Real sensors compare small stretches of the picture with special pixels.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "autofocus",
+      "phase detection",
+      "camera",
+      "optics"
+    ],
+    "privacy": "public",
+    "voice": [
+      "Two halves of a lens make two pictures. Shifted means blurred.",
+      "The shift tells the camera which way to move the lens, and how far.",
+      "Too far, and they shift the other way. No shift means sharp."
+    ],
+    "at": [
+      0,
+      4.5,
+      8.5
+    ]
+  }
+]

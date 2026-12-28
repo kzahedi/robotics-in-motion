@@ -130,4 +130,4 @@ class Film:
         b.inputs[1].default_value = 1. if self.look == "dark" else .75
 
     def camera_ready(self, samples, size):
-        R = self.scene.render; R.engine = "BLENDER_EEVEE"; self.scene.eevee.taa_render_samples = samples; self.scene.eevee.use_raytracing = True; R.resolution_x, R.resolution_y = size; self.scene.view_settings.view_transform = "AgX"; self.scene.view_settings.look = "AgX - Medium High Contrast"; R.image_settings.file_format = "PNG"
+        R = self.scene.render; R.engine = "BLENDER_EEVEE"; self.scene.eevee.taa_render_samples = samples; self.scene.eevee.use_raytracing = True; self.scene.eevee.shadow_pool_size = "1024"; R.resolution_x, R.resolution_y = size; self.scene.view_settings.view_transform = "AgX"; self.scene.view_settings.look = "AgX - Medium High Contrast"; R.image_settings.file_format = "PNG"
