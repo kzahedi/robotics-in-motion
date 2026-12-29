@@ -1,6 +1,6 @@
 # Robotics in Motion
 
-The core concepts of robotics as short films, one film for each joint, gear or sensor. Small Python scripts build and move the models in [Blender](https://www.blender.org).
+The core concepts of robotics as short films, one film for each joint, gear, sensor or actuator. Small Python scripts build and move the models in [Blender](https://www.blender.org).
 
 The films are on YouTube: https://www.youtube.com/@KeyanZahedi
 
@@ -68,7 +68,21 @@ Sensors whose film has several parts (each part has its own script, `youtube/gro
 | Inertial sensor | MEMS chip | acceleration, turning and drift | `sensors/mems.py` |
 |  | Two masses | why a gyroscope does not mind a bump | `sensors/mems_pair.py` |
 
-More sensors, actuators and algorithms are planned, see [PLAN.md](PLAN.md).
+Actuators:
+
+| Film | What it shows | Script |
+|---|---|---|
+| Brushed DC motor | commutator, load and stall | `actuators/dc_motor.py` |
+| Brushless DC motor | why it must know its rotor angle | `actuators/brushless.py` |
+| Stepper motor | open loop, step loss and homing | `actuators/stepper.py` |
+| Servo | closed loop control of motor, gears and sensor | `actuators/servo.py` |
+| Hydraulic or pneumatic cylinder | why oil holds and air bounces | `actuators/cylinders.py` |
+| Tendon-driven finger | underactuated, adaptive, and slack | `actuators/tendon_finger.py` |
+| Linkage-driven finger | lead screw and coupled joints | `actuators/screw_finger.py` |
+| Quasi-direct drive | why humanoids use a low gear ratio | `actuators/joint_motor.py` |
+| Planetary roller screw | the linear actuator in a humanoid knee | `actuators/roller_screw.py` |
+
+Algorithms are next, see [PLAN.md](PLAN.md).
 
 ## Make a film yourself
 
@@ -94,8 +108,8 @@ On a Mac with Blender in the Applications folder, `BLENDER=...` is not needed. P
 - `motion/render.py`, `motion/film.sh`: render pictures and films
 - `motion/teeth.py`, `motion/gears.py`: calculated tooth shapes. `motion/check_teeth.py` and `motion/check_gears.py` test whether teeth cut into each other
 - `motion/cases.py`: for films that show the same gear several times, each time with another part held
-- `motion/sound.py`, `motion/waves.py`: the calculated sound beam and its waves. `motion/light.py`: rays, dots and glass. `motion/panel.py`: signals and pictures beside the model. `motion/seen.py`: the scene of the two depth cameras
-- `joints/`, `gears/`, `sensors/`: one script per film or part of a film. `build(film)` makes the parts and returns `pose(t)`, which puts them where they belong at the time `t`
+- `motion/sound.py`, `motion/waves.py`: the calculated sound beam and its waves. `motion/light.py`: rays, dots and glass. `motion/panel.py`: signals and pictures beside the model. `motion/seen.py`: the scene of the two depth cameras. `motion/hand.py`: the robot finger
+- `joints/`, `gears/`, `sensors/`, `actuators/`: one script per film or part of a film. `build(film)` makes the parts and returns `pose(t)`, which puts them where they belong at the time `t`
 - `youtube/`: titles, descriptions and tags of the videos, the spoken texts, and the scripts that add the voice ([Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)), join the parts of a film and upload them
 
 Colours: orange moves, yellow is driven, steel stands still, blue explains.
