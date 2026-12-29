@@ -222,6 +222,34 @@
     ]
   },
   {
+    "film": "films/mems.mp4",
+    "title": "Inertial Sensor: Inside a MEMS Chip | Robotics in Motion",
+    "description": "Phones, drones and robots feel motion with a small silicon chip (MEMS: micro-electro-mechanical system).\n\nAcceleration: a silicon plate hangs on thin springs and lags behind when the chip speeds up. Its fingers sit between fixed fingers, so the gaps change, and with them the electrical capacitance.\n\nTurning: a mass vibrates all the time. When the chip turns, the Coriolis force pushes it sideways.\n\nDrift: adding up the turning gives the angle. Every small error is added up too, so the angle drifts away (orange line).\n\nThe numbers are those of an example sensor: resonance 5 kHz, gaps of 2 micrometres, 100 femtofarads on each side; the mass for turning vibrates at 20 kHz, 5 micrometres to each side. The sensor is drawn as a large, simplified model with fewer and larger fingers. Compared with the gaps, the plate's movement is drawn 200 times larger. The vibration is shown 16,000 times slower. The drift is 1.5 degrees per second, far more than in a good sensor. Gravity is left out.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "mems",
+      "imu",
+      "accelerometer",
+      "gyroscope",
+      "coriolis force"
+    ],
+    "privacy": "public",
+    "voice": [
+      "In a real chip, the mass is a tiny silicon plate on thin springs. When the chip speeds up, it lags behind.",
+      "The gaps between the fingers change. The chip measures this as capacitance.",
+      "For turning, another mass vibrates all the time. When the chip turns, the mass is pushed sideways.",
+      "Adding up the turning gives the angle. But small errors add up too, and the angle drifts away."
+    ],
+    "at": [
+      0,
+      7.3,
+      12.3,
+      20.4
+    ]
+  },
+  {
     "film": "films/camera.mp4",
     "title": "Camera: How a Point in Space Becomes a Pixel | Robotics in Motion",
     "description": "Light from every point goes in a straight line through one small hole and lands upside down on the picture: u = f · X / Z. A real camera has a lens instead of the hole, but the same formula describes where a point lands.\n\nThe size of the picture is that of the middle of the cube. The distance f is 9.5 mm; it is drawn 100 times larger.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",

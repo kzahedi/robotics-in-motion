@@ -35,6 +35,7 @@ The films are on YouTube: https://www.youtube.com/@KeyanZahedi
 | LIDAR: earlier flash | a far wall looks near | `sensors/lidar_early.py` |
 | LIDAR: surfaces | black, mirrors and glass | `sensors/lidar_surfaces.py` |
 | Encoder | counting lines, and a code for every angle | `sensors/encoder.py` |
+| Inertial sensor | inside a MEMS chip: acceleration, turning and drift | `sensors/mems.py` |
 | Camera | how a point in space becomes a pixel | `sensors/camera.py` |
 | Dot grid | depth from the shift of infrared dots | `sensors/dot_grid.py` |
 | Time-of-flight camera | every pixel measures time | `sensors/tof_camera.py` |
