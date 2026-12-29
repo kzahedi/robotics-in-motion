@@ -102,7 +102,13 @@ class Film:
         return o, m.node_tree.nodes["Emission"].inputs
     def heading(self, title, freedom, explained):
         y = 400
-        for l in title.split("|"): self.word(92, y, l, 118, self.L["title"], True); y += 128
+        for l in title.split("|"):
+            if "G" in l:      # Blender draws a spike at a bold G, so the thin word is drawn eight times, each a little shifted
+                for dx in (-1, 0, 1):
+                    for dy in (-1, 0, 1):
+                        if dx or dy: o, _ = self.word(92 + 1.65 * dx, y + 1.65 * dy, l, 118, self.L["title"], True); o.data.offset = 0
+            else: self.word(92, y, l, 118, self.L["title"], True)
+            y += 128
         self.word(96, y - 28, freedom, 42, self.L["accent"] if self.look == "light" else (.10, .68, .88), True); y += 28
         for l in explained.split("|"): self.word(96, y, l, 33, self.L["words"]); y += 48
         self.row = y + 48

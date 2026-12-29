@@ -5,7 +5,7 @@ python3 youtube/upload.py --login                                   sign in once
 python3 youtube/upload.py youtube/joints.json                       only shows what would be uploaded
 python3 youtube/upload.py youtube/joints.json revolute --upload     uploads these films (no name: all), public unless the list or --privacy says otherwise
 
-The sign-in key (client.json) and what is remembered are in ~/.config/robotics-in-motion, never in this folder. A film that was uploaded once is not uploaded again.
+The sign-in key (client.json) and what is remembered are in ~/.config/robotics-in-motion, never in this folder. A film that was uploaded once is not uploaded again, and a film that is only a part of a longer one (youtube/group.py) is not uploaded alone.
 Every film goes into the playlist from youtube/playlist.json, in the order of the uploads; the playlist is made with the first film."""
 import argparse, base64, getpass, hashlib, http.server, json, os, re, secrets, sys, time, urllib.error, urllib.parse, urllib.request, webbrowser
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); HOME = os.path.expanduser("~/.config/robotics-in-motion"); KEY, TOKEN, DONE, LISTED = (os.path.join(HOME, n) for n in ("client.json", "token.json", "uploaded.json", "playlist.json"))
@@ -81,6 +81,7 @@ if __name__ == "__main__":
     done = load(DONE, {}); todo = []
     for f in films:
         if o.names and name(f) not in o.names: continue
+        if "part_of" in f: print(f"{name(f):12} is a part of {f['part_of']}, so it is not uploaded alone"); continue
         f["privacy"] = o.privacy or f.get("privacy", "public"); there = os.path.exists(os.path.join(ROOT, with_voice(f))); print(f"{name(f):12} {f['privacy']:9} {f['title']}   " + (f"already uploaded: https://youtu.be/{done[f['film']]}" if f["film"] in done else f"ready: {with_voice(f)}" if there else "film is missing"))
         if there and f["film"] not in done: todo.append(f)
     bad = dead_links(todo)

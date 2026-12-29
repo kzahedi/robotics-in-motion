@@ -1,6 +1,6 @@
 # Robotics in Motion
 
-The core concepts of robotics as short films, one idea per film. Every film is a small Python script that builds and moves its model in [Blender](https://www.blender.org).
+The core concepts of robotics as short films, one film for each joint, gear or sensor. Small Python scripts build and move the models in [Blender](https://www.blender.org).
 
 The films are on YouTube: https://www.youtube.com/@KeyanZahedi
 
@@ -24,22 +24,49 @@ The films are on YouTube: https://www.youtube.com/@KeyanZahedi
 | Worm gear | 36 : 1 | `gears/worm.py` |
 | Harmonic drive | 20 : 1 | `gears/harmonic.py` |
 
+Sensors with one film:
+
 | Film | What it shows | Script |
 |---|---|---|
-| Ultrasonic sensor | distance from the time of an echo | `sensors/ultrasonic.py` |
-| Ultrasonic: tilted wall | why the echo gets lost | `sensors/ultrasonic_tilt.py` |
-| Ultrasonic: two sensors | one hears the pulse of the other | `sensors/ultrasonic_two.py` |
-| Ultrasonic: earlier pulse | an old echo is taken for the new one | `sensors/ultrasonic_early.py` |
-| Laser distance | distance from the time of a flash of light | `sensors/laser.py` |
-| LIDAR | a turning laser draws the room | `sensors/lidar_scan.py` |
-| LIDAR: earlier flash | a far wall looks near | `sensors/lidar_early.py` |
-| LIDAR: surfaces | black, mirrors and glass | `sensors/lidar_surfaces.py` |
-| Encoder | counting lines, and a code for every angle | `sensors/encoder.py` |
-| Inertial sensor | inside a MEMS chip: acceleration, turning and drift | `sensors/mems.py` |
-| Camera | how a point in space becomes a pixel | `sensors/camera.py` |
-| Dot grid | depth from the shift of infrared dots | `sensors/dot_grid.py` |
+| Laser triangulation | distance from an angle | `sensors/triangulation.py` |
+| Phase measurement | distance from the shift of a light wave | `sensors/phase.py` |
+| Radar | how the Doppler effect shows speed | `sensors/radar.py` |
+| Stereo | depth from two cameras | `sensors/stereo.py` |
 | Time-of-flight camera | every pixel measures time | `sensors/tof_camera.py` |
-| Autofocus | two halves of the lens, two pictures | `sensors/autofocus.py` |
+| Event camera | every pixel reports only changes | `sensors/event_camera.py` |
+| Encoder | counting lines, and a code for every angle | `sensors/encoder.py` |
+| Potentiometer and Hall sensor | two ways to measure a joint angle | `sensors/joint_angle.py` |
+| Compass | why motors confuse the sense of north | `sensors/compass.py` |
+| GPS | position from satellites, and reflections between houses | `sensors/gps.py` |
+| Force sensor | how a thin wire feels a load | `sensors/force.py` |
+| Tactile skin | feeling touch with many cells | `sensors/tactile.py` |
+| Bumper and infrared sensor | feel the wall, or see it before | `sensors/proximity.py` |
+
+Sensors whose film has several parts (each part has its own script, `youtube/group.py` joins them):
+
+| Film | Part | What it shows | Script |
+|---|---|---|---|
+| Ultrasonic sensors | How it works | distance from the time of an echo | `sensors/ultrasonic.py` |
+|  | Tilted wall | why the echo gets lost | `sensors/ultrasonic_tilt.py` |
+|  | Wide beam | the sensor does not know the direction | `sensors/ultrasonic_wide.py` |
+|  | Special echoes | corners, foam and the blind zone | `sensors/ultrasonic_corner.py` |
+|  | Two sensors | one hears the pulse of the other | `sensors/ultrasonic_two.py` |
+|  | Earlier pulse | an old echo is taken for the new one | `sensors/ultrasonic_early.py` |
+| LIDAR | One beam | distance from the time of a flash of light | `sensors/laser.py` |
+|  | Turning beam | a turning laser draws the room | `sensors/lidar_scan.py` |
+|  | Surfaces | black, mirrors and glass | `sensors/lidar_surfaces.py` |
+|  | Edges | points that hang in the air | `sensors/lidar_edge.py` |
+|  | Earlier flash | a far wall looks near | `sensors/lidar_early.py` |
+|  | Two LIDARs | one sees the light of the other | `sensors/lidar_two.py` |
+|  | Rain | a drop looks like a wall | `sensors/lidar_rain.py` |
+|  | Moving robot | why the room looks bent | `sensors/lidar_moving.py` |
+| Camera | Picture | how a point in space becomes a pixel | `sensors/camera.py` |
+|  | Lens distortion | why straight lines are bent, and calibration | `sensors/lens.py` |
+|  | Autofocus | two halves of the lens, two pictures | `sensors/autofocus.py` |
+| Infrared dot grid | How it works | depth from the shift of infrared dots | `sensors/dot_grid.py` |
+|  | When it fails | black, mirrors and sunlight | `sensors/infrared_fails.py` |
+| Inertial sensor | MEMS chip | acceleration, turning and drift | `sensors/mems.py` |
+|  | Two masses | why a gyroscope does not mind a bump | `sensors/mems_pair.py` |
 
 More sensors, actuators and algorithms are planned, see [PLAN.md](PLAN.md).
 
@@ -68,8 +95,8 @@ On a Mac with Blender in the Applications folder, `BLENDER=...` is not needed. P
 - `motion/teeth.py`, `motion/gears.py`: calculated tooth shapes. `motion/check_teeth.py` and `motion/check_gears.py` test whether teeth cut into each other
 - `motion/cases.py`: for films that show the same gear several times, each time with another part held
 - `motion/sound.py`, `motion/waves.py`: the calculated sound beam and its waves. `motion/light.py`: rays, dots and glass. `motion/panel.py`: signals and pictures beside the model. `motion/seen.py`: the scene of the two depth cameras
-- `joints/`, `gears/`, `sensors/`: one script per film. `build(film)` makes the parts and returns `pose(t)`, which puts them where they belong at the time `t`
-- `youtube/`: titles, descriptions and tags of the videos, the spoken texts, and the scripts that add the voice ([Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)) and upload them
+- `joints/`, `gears/`, `sensors/`: one script per film or part of a film. `build(film)` makes the parts and returns `pose(t)`, which puts them where they belong at the time `t`
+- `youtube/`: titles, descriptions and tags of the videos, the spoken texts, and the scripts that add the voice ([Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)), join the parts of a film and upload them
 
 Colours: orange moves, yellow is driven, steel stands still, blue explains.
 

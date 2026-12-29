@@ -21,7 +21,8 @@
     "at": [
       0,
       7.6
-    ]
+    ],
+    "part_of": "films/groups/ultrasonic_sensor.mp4"
   },
   {
     "film": "films/ultrasonic_tilt.mp4",
@@ -49,7 +50,8 @@
       5.2,
       10.2,
       15.2
-    ]
+    ],
+    "part_of": "films/groups/ultrasonic_sensor.mp4"
   },
   {
     "film": "films/ultrasonic_two.mp4",
@@ -73,7 +75,8 @@
     "at": [
       0,
       7.3
-    ]
+    ],
+    "part_of": "films/groups/ultrasonic_sensor.mp4"
   },
   {
     "film": "films/ultrasonic_early.mp4",
@@ -97,7 +100,8 @@
     "at": [
       0,
       7.8
-    ]
+    ],
+    "part_of": "films/groups/ultrasonic_sensor.mp4"
   },
   {
     "film": "films/laser.mp4",
@@ -120,7 +124,8 @@
     "at": [
       0,
       6.2
-    ]
+    ],
+    "part_of": "films/groups/lidar.mp4"
   },
   {
     "film": "films/lidar_scan.mp4",
@@ -145,7 +150,8 @@
       0,
       4.6,
       7.7
-    ]
+    ],
+    "part_of": "films/groups/lidar.mp4"
   },
   {
     "film": "films/lidar_early.mp4",
@@ -167,7 +173,8 @@
     "at": [
       0,
       6.4
-    ]
+    ],
+    "part_of": "films/groups/lidar.mp4"
   },
   {
     "film": "films/lidar_surfaces.mp4",
@@ -194,7 +201,8 @@
       5.2,
       10.2,
       15.2
-    ]
+    ],
+    "part_of": "films/groups/lidar.mp4"
   },
   {
     "film": "films/encoder.mp4",
@@ -247,7 +255,8 @@
       7.3,
       12.3,
       20.4
-    ]
+    ],
+    "part_of": "films/groups/inertial_sensor.mp4"
   },
   {
     "film": "films/camera.mp4",
@@ -269,6 +278,32 @@
     "at": [
       0,
       6.0
+    ],
+    "part_of": "films/groups/camera_sensor.mp4"
+  },
+  {
+    "film": "films/stereo.mp4",
+    "title": "Stereo Vision: How Two Cameras See Depth | Robotics in Motion",
+    "description": "Two cameras see the same point in slightly different places. The nearer the point, the larger the shift between the two pictures: depth = f x b / shift. Here f is the focal length (600 pixels) and b the distance between the cameras (0.6 metres).\n\nCube: the shift grows when it comes closer.\nPlain white wall: every place looks the same, so the second camera finds no matching point and there is no depth.\nWall with a pattern: the points can be matched again. The shift is 138 pixels, and the wall is 2.60 metres away.\n\nThat is why some depth cameras project their own pattern of infrared dots.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "stereo vision",
+      "depth camera",
+      "computer vision",
+      "disparity"
+    ],
+    "privacy": "public",
+    "voice": [
+      "Two cameras see the same point in two different places. The closer it is, the larger the shift. That gives the depth.",
+      "On a plain wall, every place looks the same. The second camera finds no match.",
+      "With a pattern, it works again."
+    ],
+    "at": [
+      0,
+      8.4,
+      14.2
     ]
   },
   {
@@ -292,7 +327,8 @@
     "at": [
       0,
       5.4
-    ]
+    ],
+    "part_of": "films/groups/infrared_dots.mp4"
   },
   {
     "film": "films/tof_camera.mp4",
@@ -339,6 +375,478 @@
       0,
       4.5,
       8.5
+    ],
+    "part_of": "films/groups/camera_sensor.mp4"
+  },
+  {
+    "film": "films/lidar_moving.mp4",
+    "title": "LIDAR on a Moving Robot: Why the Room Looks Bent | Robotics in Motion",
+    "description": "A LIDAR measures one point after the other. If the robot drives during a scan, each point is measured from another place. Drawn as if the robot stood still, the room is bent. If the robot includes its own way, the points are in the right place again.\n\nThe scanner in the film needs 4 seconds for one turn, and the robot drives 0.9 metres in that time. Real scanners turn 5 to 20 times per second, so the error is much smaller, but it is there.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "lidar",
+      "motion distortion",
+      "deskewing",
+      "mapping"
+    ],
+    "privacy": "public",
+    "voice": [
+      "The robot stands still and scans the room. The points are where the walls are.",
+      "Now it drives while it scans. Each point is measured from another place, so the map is bent.",
+      "It knows how far it drove. With that, the points move to the right place."
+    ],
+    "at": [
+      0,
+      6.3,
+      12.3
+    ],
+    "part_of": "films/groups/lidar.mp4"
+  },
+  {
+    "film": "films/gps.mp4",
+    "title": "GPS: How Satellites Find a Robot, and How Houses Fool It | Robotics in Motion",
+    "description": "A satellite signal travels at the speed of light, so its travel time gives the distance to the satellite. On the ground, one distance is a ring. Three rings meet at the receiver.\n\nBetween houses, the straight way can be blocked, and the signal arrives over a wall. The detour of 24 metres makes one ring too large, and the measured place is 23 metres away from the real one (multipath).\n\nThe satellites are drawn much nearer than they are; in reality they fly about 20,000 kilometres above the ground. The film leaves out that the clock of the receiver is not exact. That is why at least four satellites are needed.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "gps",
+      "gnss",
+      "multipath",
+      "localization"
+    ],
+    "privacy": "public",
+    "voice": [
+      "The travel time of a signal gives the distance to a satellite. Each distance is a ring. Where the rings meet, there is the robot.",
+      "Now a house is in the way, and the signal comes over another wall. This detour makes the ring too large, and the place is wrong."
+    ],
+    "at": [
+      0,
+      8.5
     ]
+  },
+  {
+    "film": "films/force.mp4",
+    "title": "Force Sensor: How a Thin Wire Feels a Load | Robotics in Motion",
+    "description": "A force bends a bar. The thin wire on the bar (a strain gauge) gets a little longer, and its resistance grows. That measures the force.\n\nHeat makes the resistance grow too. So one wire alone shows 12 newtons although there is no load. A second wire below the bar gets shorter under the load, but it feels the same heat. The difference of the two is the force.\n\nExample values: 350 ohm, gauge factor 2, 20 newtons, 30 degrees of heat. The bending is drawn much larger than it is.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "strain gauge",
+      "force sensor",
+      "load cell",
+      "wheatstone bridge"
+    ],
+    "privacy": "public",
+    "voice": [
+      "A force bends the bar. The wire on it gets longer, and its resistance grows.",
+      "Heat does the same. There is no load, but the sensor shows twelve newtons.",
+      "A second wire below the bar gets shorter under the load. The difference is the force, hot or cold."
+    ],
+    "at": [
+      0,
+      7.0,
+      13.0
+    ]
+  },
+  {
+    "film": "films/event_camera.mp4",
+    "title": "Event Camera: Every Pixel Reports Only Changes | Robotics in Motion",
+    "description": "A normal camera takes one picture after the other. An event camera takes no pictures: each pixel reports on its own when it gets brighter (blue) or darker (orange).\n\nFast movement stays sharp, while the normal picture blurs. But if nothing moves, no pixel reports anything, and the event camera sees nothing.\n\nBoth cameras are calculated with 34 x 34 pixels. The movement is shown in slow motion.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "event camera",
+      "neuromorphic",
+      "computer vision",
+      "motion blur"
+    ],
+    "privacy": "public",
+    "voice": [
+      "This camera takes no pictures. Every pixel only reports when it gets brighter or darker.",
+      "Fast movement blurs the normal picture. The event camera still sees sharp edges.",
+      "But when nothing moves, it sees nothing."
+    ],
+    "at": [
+      0,
+      6.1,
+      11.6
+    ]
+  },
+  {
+    "film": "films/joint_angle.mp4",
+    "title": "Potentiometer and Hall Sensor: Two Ways to Measure a Joint Angle | Robotics in Motion",
+    "description": "Potentiometer: an arm slides on a track, and the voltage tells the angle. In the film, 300 degrees are 5 volts. Where the track is worn, the arm loses contact, and the sensor shows 0 degrees for a moment.\n\nHall sensor: a magnet turns above a chip. The chip feels the magnetic field in two directions, and the two values give the angle for a whole turn. Nothing touches, so nothing wears out. But other strong magnets nearby can disturb it.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "potentiometer",
+      "hall effect",
+      "magnetic encoder",
+      "joint angle"
+    ],
+    "privacy": "public",
+    "voice": [
+      "An arm slides on a track. The voltage tells the angle.",
+      "But the track wears out. Where the contact is lost, the sensor shows zero.",
+      "A magnet above a chip touches nothing. The chip feels the field in two directions, and that gives the angle, for a whole turn."
+    ],
+    "at": [
+      0,
+      4.9,
+      10.4
+    ]
+  },
+  {
+    "film": "films/compass.mp4",
+    "title": "Compass Sensor: Why Motors Confuse a Robot's Sense of North | Robotics in Motion",
+    "description": "A magnetometer feels the magnetic field of the Earth and so finds north. But a motor has a magnetic field too. The sensor feels the sum of both, and the needle points the wrong way. The error changes when the robot turns, because the field of the motor turns with it.\n\nThe field of a small motor gets weaker with the third power of the distance. Twice as far away, only an eighth is left, and the largest error falls from 49 to 5 degrees.\n\nExample values: 20 microtesla of the Earth along the ground, 15 microtesla of the motor.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "magnetometer",
+      "compass",
+      "magnetic field",
+      "imu"
+    ],
+    "privacy": "public",
+    "voice": [
+      "The sensor feels the field of the Earth. So the robot knows where north is.",
+      "The motor has a magnetic field too. Now the needle points the wrong way, and the error changes as the robot turns.",
+      "Twice as far away, only an eighth of the motor's field is left."
+    ],
+    "at": [
+      0,
+      5.0,
+      12.5
+    ]
+  },
+  {
+    "film": "films/tactile.mp4",
+    "title": "Tactile Skin: How a Robot Feels Touch, and Why It Sees Ghosts | Robotics in Motion",
+    "description": "A tactile skin has many small cells, and each one measures how hard it is pressed. So the robot knows where something touches it, and how hard.\n\nTo save wires, all cells of a row share one wire, and all cells of a column share another. If three corners of a rectangle are pressed, the current finds a way through all three, and the fourth corner looks pressed too: a ghost. A diode in each cell lets the current pass in one direction only, and the ghost is gone.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "tactile sensor",
+      "robot skin",
+      "pressure sensor",
+      "ghosting"
+    ],
+    "privacy": "public",
+    "voice": [
+      "Many small cells feel where something touches the skin, and how hard.",
+      "Three cells are pressed, but the robot sees four. The current takes a detour through the shared wires, and makes a ghost.",
+      "With a diode in each cell, it is gone."
+    ],
+    "at": [
+      0,
+      7.4,
+      14.4
+    ]
+  },
+  {
+    "film": "films/triangulation.mp4",
+    "title": "Laser Triangulation: Measuring Distance with an Angle | Robotics in Motion",
+    "description": "A laser makes a spot on the wall, and a lens beside it projects the spot onto a sensor. The nearer the wall, the larger the shift of the picture: distance = f x b / shift.\n\nNear, the sensor is very exact: about 1 millimetre at 0.45 metres. Far away the picture hardly moves, and at 2.20 metres it is only exact to 2.4 centimetres. The error grows with the square of the distance.\n\nExample values: focal length 1000 pixels, 10 centimetres between laser and lens, half a pixel of uncertainty. Laser and lens are drawn farther apart than that.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "triangulation",
+      "laser",
+      "distance sensor"
+    ],
+    "privacy": "public",
+    "voice": [
+      "A camera beside the laser sees the spot under an angle. The closer the wall, the farther its picture moves.",
+      "Far away, it hardly moves. So near is exact, and far is not."
+    ],
+    "at": [
+      0,
+      7.0
+    ]
+  },
+  {
+    "film": "films/phase.mp4",
+    "title": "Phase Measurement: Distance from the Shift of a Light Wave | Robotics in Motion",
+    "description": "The light does not flash. It gets brighter and darker all the time, like a wave. The echo comes back a little later, so its wave is shifted, and the shift gives the distance.\n\nBut after one whole wave, everything looks the same again. With 10 million waves per second, that happens every 15 metres: the wall at 19 metres looks as if it were at 4 metres. Real sensors use several wave lengths to tell the difference.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "time of flight",
+      "phase shift",
+      "laser",
+      "distance sensor",
+      "ambiguity"
+    ],
+    "privacy": "public",
+    "voice": [
+      "This light gets brighter and darker, like a wave. The shift of the echo gives the distance.",
+      "But after one whole wave, everything looks the same. Nineteen metres look like four."
+    ],
+    "at": [
+      0,
+      8.0
+    ]
+  },
+  {
+    "film": "films/lidar_two.mp4",
+    "title": "Two LIDARs in One Room: When One Sees the Light of the Other | Robotics in Motion",
+    "description": "When several robots with LIDAR work in one room, a scanner can catch the light of another one. It takes this light for its own echo and measures a wrong distance (orange points).\n\nIf every scanner sends its own pattern of flashes, it knows its own light again and ignores the rest.\n\nIn the film, the second scanner turns 13 times faster than the first, and the scanners catch foreign light more easily than in reality, so that it happens often enough to be seen.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "lidar",
+      "interference",
+      "crosstalk",
+      "mapping"
+    ],
+    "privacy": "public",
+    "voice": [
+      "Two scanners share a room. Sometimes, one catches the light of the other. It takes it for its own echo, and measures a wrong distance.",
+      "Now each one sends its own pattern of flashes. It knows its own light, and all points are right."
+    ],
+    "at": [
+      0,
+      8.4
+    ],
+    "part_of": "films/groups/lidar.mp4"
+  },
+  {
+    "film": "films/lidar_rain.mp4",
+    "title": "LIDAR in the Rain: When a Drop Looks Like a Wall | Robotics in Motion",
+    "description": "A drop of rain near the scanner sends a little light back, before the light from the wall arrives. If the sensor counts the first echo, the drop becomes a point in the map (orange).\n\nMany LIDARs can hear several echoes of one flash. If the last one counts, the walls are there again.\n\nThe rain falls in slow motion, and the drops are drawn larger than they are. Real scanners also need filters for thick fog, where hardly any light reaches the wall.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "lidar",
+      "rain",
+      "multi echo",
+      "autonomous driving"
+    ],
+    "privacy": "public",
+    "voice": [
+      "In the rain, some of the light comes back from a drop, before the wall answers. The first echo is wrong.",
+      "Many scanners hear more than one echo. If the last one counts, the walls are there again."
+    ],
+    "at": [
+      0,
+      8.6
+    ],
+    "part_of": "films/groups/lidar.mp4"
+  },
+  {
+    "film": "films/lidar_edge.mp4",
+    "title": "LIDAR Edge Points: Why Some Points Hang in the Air | Robotics in Motion",
+    "description": "The beam of a LIDAR is not infinitely thin. At the edge of a box, one part of the beam hits the box, and the rest hits the wall behind it. The sensor mixes the two, and the point hangs in the air between them (mixed pixels).\n\nA simple filter helps: points without neighbours are thrown away.\n\nThe beam in the film is much wider than a real one.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "lidar",
+      "mixed pixels",
+      "flying pixels",
+      "point cloud"
+    ],
+    "privacy": "public",
+    "voice": [
+      "A beam is wider than a line. At the edge, one part hits the box, the rest hits the wall. The sensor mixes them, and the point hangs in the air.",
+      "A filter throws away points without neighbours."
+    ],
+    "at": [
+      0,
+      9.8
+    ],
+    "part_of": "films/groups/lidar.mp4"
+  },
+  {
+    "film": "films/proximity.mp4",
+    "title": "Bumper and Infrared Sensor: Feel the Wall or See It Before | Robotics in Motion",
+    "description": "Bumper: a switch that closes when the robot touches something. Simple and safe, but late.\n\nInfrared: the robot sends out light and measures how much comes back. Much light means near, so it can stop before the wall. But a black wall sends back only little light and seems far away. The robot brakes too late and touches it. Then the bumper helps.\n\nExample values: the white wall sends back 85 percent of the light, the black one 4 percent. The robot wants to stop 12 centimetres before the wall and needs 4 centimetres to brake.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "proximity sensor",
+      "infrared sensor",
+      "bumper",
+      "mobile robot"
+    ],
+    "privacy": "public",
+    "voice": [
+      "The bumper is a switch. It feels the wall, but only when the robot touches it.",
+      "Infrared light comes back from the wall. The closer, the brighter. So the robot stops in time.",
+      "A black wall sends little light back, and seems far away. The robot brakes too late, and the bumper has to help."
+    ],
+    "at": [
+      0,
+      7.2,
+      13.9
+    ]
+  },
+  {
+    "film": "films/infrared_fails.mp4",
+    "title": "When Infrared Depth Cameras Fail: Black, Mirrors and Sunlight | Robotics in Motion",
+    "description": "This depth camera throws a grid of infrared dots and looks for them. Where no dot comes back, there is no depth.\n\nBlack swallows the dots.\nA mirror sends them somewhere else.\nThe sun contains infrared light too, and it is much brighter than the dots.\n\nThe small picture shows what the camera knows: warm colours are near, cold colours are far, and black means nothing.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "depth camera",
+      "structured light",
+      "infrared",
+      "sunlight"
+    ],
+    "privacy": "public",
+    "voice": [
+      "This camera needs its infrared dots. The white ball sends them back. Black swallows them, the mirror sends them away. There, the camera sees holes.",
+      "Then the sun comes out. It outshines the dots, and there is no depth at all."
+    ],
+    "at": [
+      0,
+      9.4
+    ],
+    "part_of": "films/groups/infrared_dots.mp4"
+  },
+  {
+    "film": "films/lens.mp4",
+    "title": "Lens Distortion: Why a Camera Bends Straight Lines | Robotics in Motion",
+    "description": "A wide lens bends straight lines. In the corner of this picture, a point is 23 pixels away from where it should be. A robot that measures with this picture makes mistakes.\n\nCalibration: the camera looks at a pattern whose lines are known to be straight. That shows how much the lens bends, and then every picture can be corrected.\n\nModel: r' = r (1 + k r x r), with k = -0.32 and a focal length of 300 pixels.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "camera calibration",
+      "lens distortion",
+      "computer vision",
+      "opencv"
+    ],
+    "privacy": "public",
+    "voice": [
+      "The lines on this board are straight. But a wide lens bends them in the picture.",
+      "The robot knows the pattern. So it can calculate how the lens bends, and take it out. Now the lines are straight, and it can measure."
+    ],
+    "at": [
+      0,
+      5.8
+    ],
+    "part_of": "films/groups/camera_sensor.mp4"
+  },
+  {
+    "film": "films/mems_pair.mp4",
+    "title": "Gyroscope Chip: Why Two Masses Are Better Than One | Robotics in Motion",
+    "description": "A gyroscope chip has a mass that vibrates all the time. When the chip turns, the Coriolis force pushes it sideways. But a bump pushes it sideways too, and one mass alone cannot tell the difference.\n\nSo many chips have two masses that vibrate against each other. Turning pushes one up and the other down. A bump pushes both the same way. The sensor takes the difference of the two: the turning stays, and the bump cancels out.\n\nExample values: 20,000 vibrations per second, less than a nanometre sideways. The film shows the vibration 16,000 times slower and the movement sideways much larger than it is. Real chips do not cancel every bump completely.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "mems",
+      "gyroscope",
+      "imu",
+      "coriolis force",
+      "differential measurement"
+    ],
+    "privacy": "public",
+    "voice": [
+      "Two masses vibrate against each other. When the chip turns, one is pushed up, the other one down.",
+      "A bump pushes both the same way. In the difference, nothing is left.",
+      "So the chip can be hit while it turns, and it still measures only the turning."
+    ],
+    "at": [
+      0,
+      8.0,
+      13.0
+    ],
+    "part_of": "films/groups/inertial_sensor.mp4"
+  },
+  {
+    "film": "films/radar.mp4",
+    "title": "Radar: How the Doppler Effect Shows Speed | Robotics in Motion",
+    "description": "A radar sends out radio waves, and a car sends some of them back. If the car comes closer, the waves of the echo are pushed together. If it drives away, they are pulled apart. This change (Doppler effect) gives the speed.\n\nA car at 20 metres per second changes a 77 gigahertz radar wave by about 10 kilohertz.\n\nBut if the car drives sideways, its distance stays the same, and the echo does not change. The radar sees no speed although the car is moving. That is why radars also measure the direction, again and again.\n\nThe waves are drawn much longer and slower than they are.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "radar",
+      "doppler effect",
+      "autonomous driving",
+      "automotive radar"
+    ],
+    "privacy": "public",
+    "voice": [
+      "The car comes closer, and pushes the waves of the echo together. That shows how fast it is.",
+      "It drives away, and the waves are pulled apart.",
+      "Now it drives sideways. The distance stays the same, the echo does not change, and the radar sees no speed."
+    ],
+    "at": [
+      0,
+      7.1,
+      11.0
+    ]
+  },
+  {
+    "film": "films/ultrasonic_wide.mp4",
+    "title": "Ultrasonic Sensor: Why It Does Not Know the Direction | Robotics in Motion",
+    "description": "The sound beam of a small ultrasonic sensor is wide. A post 18 degrees at the side still sends 41 percent of the full echo back. The sensor measures the right distance, but not the direction: it looks as if the post stood straight ahead (orange).\n\nAt 40 degrees, the echo is too weak, and the sensor does not see the post at all.\n\nSo robots often use several sensors that look in different directions, one after the other.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "ultrasonic sensor",
+      "beam width",
+      "mobile robot",
+      "sonar"
+    ],
+    "privacy": "public",
+    "voice": [
+      "The post stands straight ahead. The echo says sixty centimetres.",
+      "Now it stands at the side. The beam is wide, so there is still an echo, and the sensor again says sixty centimetres, straight ahead.",
+      "The other side sounds just the same.",
+      "And here, it hears nothing at all."
+    ],
+    "at": [
+      0,
+      5.0,
+      13.0,
+      17.2
+    ],
+    "part_of": "films/groups/ultrasonic_sensor.mp4"
+  },
+  {
+    "film": "films/ultrasonic_corner.mp4",
+    "title": "Ultrasonic Sensor: Corners, Foam and the Blind Zone | Robotics in Motion",
+    "description": "Three special cases:\n\nCorner: a smooth wall that is tilted sends the sound away. But a corner of two walls sends it back to where it came from, even if the corner is turned.\n\nSoft foam: it swallows the sound. In this example, only 4 percent of the echo is left, too little for the sensor.\n\nToo close: at 2 centimetres, the echo is back while the sensor is still sending. It cannot hear it. This is the blind zone.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "robotics",
+      "sensors",
+      "robotics in motion",
+      "ultrasonic sensor",
+      "blind zone",
+      "sonar",
+      "corner reflector"
+    ],
+    "privacy": "public",
+    "voice": [
+      "Two walls make a corner. It sends the sound back, even if it is turned.",
+      "Foam swallows the sound. There is something, but the sensor hears no echo.",
+      "This wall is too close. The echo is back while the sensor is still sending."
+    ],
+    "at": [
+      0,
+      5.7,
+      11.3
+    ],
+    "part_of": "films/groups/ultrasonic_sensor.mp4"
   }
 ]

@@ -29,6 +29,13 @@ class Ray:
         """The part of a straight path (two points) between the ways a and b from its start."""
         p, q = Vector(path[0]), Vector(path[1]); L = (q - p).length; a, b = max(0, min(L, a)), max(0, min(L, b)); w = (q - p) / L; s.put(p + w * a, p + w * b)
 
+class Wire:
+    """A line through n points in space that can be set again for every picture."""
+    def __init__(s, f, n, material, r=.012, closed=False):
+        c = bpy.data.curves.new("wire", "CURVE"); c.dimensions = "3D"; c.bevel_depth = r; c.bevel_resolution = 3; s.p = c.splines.new("POLY"); s.p.points.add(n - 1); s.p.use_cyclic_u = closed; c.materials.append(material); s.c = c; s.o = bpy.data.objects.new("wire", c); f.scene.collection.objects.link(s.o); s.o.visible_shadow = False
+    def put(s, P): import numpy as np; P = np.asarray(P, float); s.p.points.foreach_set("co", np.concatenate([P, np.ones((len(P), 1))], 1).astype(np.float32).ravel()); s.c.update_tag(); s.o.hide_render = False
+    def hide(s): s.o.hide_render = True
+
 class Dots:
     """Many small dots in one mesh; those that are not shown have the size 0. Quick, also for thousands of dots."""
     def __init__(s, f, n, material, r=.03, fine=1):
