@@ -14,6 +14,7 @@ def picture(t, path):
     pose(t); [u(t) for u in f.updates]; bpy.context.view_layer.update(); f.scene.render.filepath = os.path.abspath(path); bpy.ops.render.render(write_still=True)
 if o.still is not None: picture(o.still, f"{o.out}/{name}-{o.look}-{o.still:g}.png"); print("OK", name)
 else:
+    if tuple(map(int, o.part.split("/")))[1] <= 2: open(f"{o.out}/number.txt", "w").write(str(round(f.seconds * FPS)))      # motion/film.sh compares it with the pictures
     for i in range(k, round(f.seconds * FPS), n):
         p = f"{o.out}/{i:05d}.png"
         if os.path.exists(p): continue

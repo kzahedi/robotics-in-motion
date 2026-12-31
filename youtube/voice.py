@@ -12,9 +12,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); MODEL = os.e
 
 def trim(s, rate):
     loud = np.flatnonzero(np.abs(s) > .004); return s[max(0, loud[0] - rate // 50):loud[-1] + rate // 12]
+SAY = {r"\b[Kk]inematics\b": "kˌɪnəmˈæɾɪks", r"\ba homogeneous\b": "ɐ hˌoʊmədʒˈiːniəs", r"(?<!\ba )\b[Hh]omogeneous\b": "hˌoʊmədʒˈiːniəs", r"\bA(?= (?:one|two|three|times|B)\b)|(?<=times )A\b": "ˈeɪ"}      # words that the voice reads wrongly by itself; A as the name of a matrix
+def sounds(model, text, lang):
+    """The text in phonetic letters, with the words from SAY put right."""
+    out, at = "", 0
+    for m in sorted((m for p in SAY for m in re.finditer(p, text)), key=lambda m: m.start()): p = next(p for p in SAY if re.fullmatch(p, m.group()) or p.startswith(r"\bA") and m.group() == "A"); b = text[at:m.start()]; out += (model.tokenizer.phonemize(b, lang) if b.strip() else "") + " " + SAY[p] + " "; at = m.end()
+    b = text[at:]; b = model.tokenizer.phonemize(b, lang) if re.search(r"\w", b) else b; return re.sub(r"\s+([.,:;?!])", r"\1", re.sub(r"\s+", " ", out + b)).strip()
 def speak(model, text, voice, speed):
     parts = []; lang = "en-gb" if voice[0] == "b" else "en-us"
-    for t in re.split(r"(?<=[.!?])\s+", text): s, rate = model.create(t, voice=voice, speed=speed, lang=lang); parts += [trim(s, rate), np.zeros(int(PAUSE * rate))]
+    for t in re.split(r"(?<=[.!?])\s+", text):
+        own = any(re.search(p, t) for p in SAY); s, rate = model.create(sounds(model, t, lang) if own else t, voice=voice, speed=speed, lang=lang, is_phonemes=own); parts += [trim(s, rate), np.zeros(int(PAUSE * rate))]
     return np.concatenate([np.zeros(int(START * rate)), *parts[:-1]]).astype(np.float32), rate
 
 def speak_at(model, texts, starts, end, voice, speed):

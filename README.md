@@ -1,6 +1,6 @@
 # Robotics in Motion
 
-The core concepts of robotics as short films, one film for each joint, gear, sensor or actuator. Small Python scripts build and move the models in [Blender](https://www.blender.org).
+The core concepts of robotics as short films, one film for each joint, gear, sensor, actuator or algorithm. Small Python scripts build and move the models in [Blender](https://www.blender.org).
 
 The films are on YouTube: https://www.youtube.com/@KeyanZahedi
 
@@ -82,7 +82,13 @@ Actuators:
 | Quasi-direct drive | why humanoids use a low gear ratio | `actuators/joint_motor.py` |
 | Planetary roller screw | the linear actuator in a humanoid knee | `actuators/roller_screw.py` |
 
-Algorithms are next, see [PLAN.md](PLAN.md).
+Algorithms, every step first with letters and then with real numbers:
+
+| Film | What it shows | Script |
+|---|---|---|
+| Inverse kinematics | from the place of the hand to the joint angles: closed form, Jacobian and Newton's method, singularity, damped least squares, cyclic coordinate descent, null space | `algorithms/inverse_kinematics.py` |
+
+`algorithms/inverse_by_hand.py` prints the numbers of this film and needs only numpy. More algorithms are next, see [PLAN.md](PLAN.md).
 
 ## Make a film yourself
 
@@ -108,8 +114,8 @@ On a Mac with Blender in the Applications folder, `BLENDER=...` is not needed. P
 - `motion/render.py`, `motion/film.sh`: render pictures and films
 - `motion/teeth.py`, `motion/gears.py`: calculated tooth shapes. `motion/check_teeth.py` and `motion/check_gears.py` test whether teeth cut into each other
 - `motion/cases.py`: for films that show the same gear several times, each time with another part held
-- `motion/sound.py`, `motion/waves.py`: the calculated sound beam and its waves. `motion/light.py`: rays, dots and glass. `motion/panel.py`: signals and pictures beside the model. `motion/seen.py`: the scene of the two depth cameras. `motion/hand.py`: the robot finger
-- `joints/`, `gears/`, `sensors/`, `actuators/`: one script per film or part of a film. `build(film)` makes the parts and returns `pose(t)`, which puts them where they belong at the time `t`
+- `motion/sound.py`, `motion/waves.py`: the calculated sound beam and its waves. `motion/light.py`: rays, dots and glass. `motion/panel.py`: signals and pictures beside the model. `motion/seen.py`: the scene of the two depth cameras. `motion/hand.py`: the robot finger. `motion/equation.py`: equations and matrices beside the model. `motion/planar.py`: the robot arm in the plane
+- `joints/`, `gears/`, `sensors/`, `actuators/`, `algorithms/`: one script per film or part of a film. `build(film)` makes the parts and returns `pose(t)`, which puts them where they belong at the time `t`
 - `youtube/`: titles, descriptions and tags of the videos, the spoken texts, and the scripts that add the voice ([Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)), join the parts of a film and upload them
 
 Colours: orange moves, yellow is driven, steel stands still, blue explains.
