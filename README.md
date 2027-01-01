@@ -86,6 +86,7 @@ Algorithms, every step first with letters and then with real numbers:
 
 | Film | What it shows | Script |
 |---|---|---|
+| Forward kinematics | from the joint angles to the hand: sine and cosine, homogeneous transformations, link after link, the order of rotation and movement, Denavit-Hartenberg parameters, reachable workspace, how an angle error grows | `algorithms/forward_kinematics.py` |
 | Inverse kinematics | from the place of the hand to the joint angles: closed form, Jacobian and Newton's method, singularity, damped least squares, cyclic coordinate descent, null space | `algorithms/inverse_kinematics.py` |
 | Bayes filter | where is the robot, when nothing is certain? Belief, sensor model, Bayes' rule, prediction with the movement, update with the measurement, a wrong measurement, a zero in the model, the cost of the grid | `algorithms/bayes_filter.py` |
 
@@ -113,6 +114,7 @@ On a Mac with Blender in the Applications folder, `BLENDER=...` is not needed. P
 
 - `motion/look.py`: what all films share, such as materials, light, camera, arrows and words
 - `motion/render.py`, `motion/film.sh`: render pictures and films
+- `motion/same.py`: notices when nothing has changed since the last picture; then `render.py` uses that picture again
 - `motion/teeth.py`, `motion/gears.py`: calculated tooth shapes. `motion/check_teeth.py` and `motion/check_gears.py` test whether teeth cut into each other
 - `motion/cases.py`: for films that show the same gear several times, each time with another part held
 - `motion/sound.py`, `motion/waves.py`: the calculated sound beam and its waves. `motion/light.py`: rays, dots and glass. `motion/panel.py`: signals and pictures beside the model. `motion/seen.py`: the scene of the two depth cameras. `motion/hand.py`: the robot finger. `motion/equation.py`: equations and matrices beside the model. `motion/planar.py`: the robot arm in the plane. `motion/corridor.py`: the corridor with three doors, the robot and the bars of its belief
