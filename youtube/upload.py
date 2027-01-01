@@ -4,6 +4,7 @@ python3 youtube/upload.py --key                                     type in clie
 python3 youtube/upload.py --login                                   sign in once in the browser
 python3 youtube/upload.py youtube/joints.json                       only shows what would be uploaded
 python3 youtube/upload.py youtube/joints.json revolute --upload     uploads these films (no name: all), public unless the list or --privacy says otherwise
+python3 youtube/upload.py youtube/joints.json revolute --texts      shows which descriptions on YouTube differ from the list; with --upload it changes them, and nothing else
 
 The sign-in key (client.json) and what is remembered are in ~/.config/robotics-in-motion, never in this folder. A film that was uploaded once is not uploaded again, and a film that is only a part of a longer one (youtube/group.py) is not uploaded alone.
 Every film goes into the playlist from youtube/playlist.json, in the order of the uploads; the playlist is made with the first film."""
@@ -63,6 +64,18 @@ def with_voice(film):
     """The version of a film that speaks (youtube/voice.py), if there is a text for it."""
     n = os.path.splitext(os.path.basename(film["film"]))[0]; return f"films/voice/{n}-af_heart.mp4" if "voice" in film else film["film"]
 
+def new_texts(films, done, access, change):
+    """Puts the descriptions of the list on YouTube, for films that are there already. Title, tags and the rest stay as they are on YouTube."""
+    for f in films:
+        if f["film"] not in done: continue
+        v = json.load(ask(f"{API}videos?part=snippet&id={done[f['film']]}", head={"Authorization": "Bearer " + access}))["items"]
+        if not v: print(f"{f['film']}: not found on YouTube"); continue
+        now = v[0]["snippet"]; same = now["description"].strip() == f["description"].strip()
+        if not same and change:
+            body = {"id": v[0]["id"], "snippet": {k: now[k] for k in ("title", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if k in now} | {"description": f["description"]}}
+            json.load(ask(f"{API}videos?part=snippet", json.dumps(body).encode(), {"Authorization": "Bearer " + access, "Content-Type": "application/json; charset=UTF-8"}, "PUT"))
+        print(f"{os.path.basename(f['film']):26} https://youtu.be/{v[0]['id']}   " + ("the same" if same else "changed" if change else f"would change, {len(now['description'])} to {len(f['description'])} letters"))
+
 def dead_links(films):
     bad = []
     for u in sorted({u for f in films for u in re.findall(r"https://\S+", f["description"])}):
@@ -71,7 +84,7 @@ def dead_links(films):
     return bad
 
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(); a.add_argument("list", nargs="?"); a.add_argument("names", nargs="*"); a.add_argument("--key", action="store_true"); a.add_argument("--login", action="store_true"); a.add_argument("--upload", action="store_true"); a.add_argument("--privacy", choices=("public", "unlisted", "private")); a.add_argument("--dead-links-ok", action="store_true"); o = a.parse_args()
+    a = argparse.ArgumentParser(); a.add_argument("list", nargs="?"); a.add_argument("names", nargs="*"); a.add_argument("--key", action="store_true"); a.add_argument("--login", action="store_true"); a.add_argument("--upload", action="store_true"); a.add_argument("--privacy", choices=("public", "unlisted", "private")); a.add_argument("--texts", action="store_true"); a.add_argument("--dead-links-ok", action="store_true"); o = a.parse_args()
     if o.key: type_key()
     if o.login: login()
     if o.key or o.login: sys.exit()
@@ -79,6 +92,10 @@ if __name__ == "__main__":
     name = lambda f: os.path.splitext(os.path.basename(f["film"]))[0]; films = json.load(open(o.list)); unknown = set(o.names) - {name(f) for f in films}
     if unknown: sys.exit(f"Not in the list: {', '.join(sorted(unknown))}")
     done = load(DONE, {}); todo = []
+    if o.texts:
+        films = [f for f in films if "part_of" not in f and f.get("description") and (not o.names or name(f) in o.names)]; bad = dead_links(films) if o.upload else []
+        if bad and not o.dead_links_ok: sys.exit("Stopped, nothing was changed. These links do not work: " + ", ".join(bad))
+        k = key(); t = load(TOKEN) or sys.exit("Sign in first: --login"); new_texts(films, done, tokens(client_id=k["client_id"], client_secret=k["client_secret"], refresh_token=t["refresh_token"], grant_type="refresh_token")["access_token"], o.upload); sys.exit()
     for f in films:
         if o.names and name(f) not in o.names: continue
         if "part_of" in f: print(f"{name(f):12} is a part of {f['part_of']}, so it is not uploaded alone"); continue

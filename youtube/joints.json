@@ -2,7 +2,7 @@
   {
     "film": "films/revolute.mp4",
     "title": "Revolute Joint | Robotics in Motion",
-    "description": "A revolute joint turns about one axis. It has 1 degree of freedom: the angle φ says everything about its position. Door hinges work this way, and so do most joints of industrial robot arms.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "description": "A revolute joint turns about one axis. It has 1 degree of freedom: the angle φ says everything about its position. Door hinges work this way, and so do most joints of industrial robot arms.\n\nSources and further reading:\nBasic Kinematics of Constrained Rigid Bodies (Carnegie Mellon): https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt4.html\nKinematic pair (Wikipedia): https://en.wikipedia.org/wiki/Kinematic_pair\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "revolute joint",
       "hinge joint",
@@ -20,7 +20,7 @@
   {
     "film": "films/prismatic.mp4",
     "title": "Prismatic Joint | Robotics in Motion",
-    "description": "A prismatic joint slides along one axis and cannot turn. It has 1 degree of freedom: the distance d. You find it in drawers, linear guides and gantry robots.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "description": "A prismatic joint slides along one axis and cannot turn. It has 1 degree of freedom: the distance d. You find it in drawers, linear guides and gantry robots.\n\nSources and further reading:\nBasic Kinematics of Constrained Rigid Bodies (Carnegie Mellon): https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt4.html\nKinematic pair (Wikipedia): https://en.wikipedia.org/wiki/Kinematic_pair\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "prismatic joint",
       "linear joint",
@@ -38,7 +38,7 @@
   {
     "film": "films/helical.mp4",
     "title": "Helical Joint (Screw Joint) | Robotics in Motion",
-    "description": "A helical joint is a screw in a nut. It turns and slides, but the thread couples both movements, so it has only 1 degree of freedom. In this film one full turn moves the screw by 20 mm.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "description": "A helical joint is a screw in a nut. It turns and slides, but the thread couples both movements, so it has only 1 degree of freedom. In this film one full turn moves the screw by 20 mm.\n\nSources and further reading:\nBasic Kinematics of Constrained Rigid Bodies (Carnegie Mellon): https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt4.html\nKinematic pair (Wikipedia): https://en.wikipedia.org/wiki/Kinematic_pair\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "helical joint",
       "screw joint",
@@ -56,7 +56,7 @@
   {
     "film": "films/cylindrical.mp4",
     "title": "Cylindrical Joint | Robotics in Motion",
-    "description": "A cylindrical joint turns about an axis and slides along the same axis. Unlike a screw, the two movements are independent, so it has 2 degrees of freedom: the angle φ and the distance d.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "description": "A cylindrical joint turns about an axis and slides along the same axis. Unlike a screw, the two movements are independent, so it has 2 degrees of freedom: the angle φ and the distance d.\n\nSources and further reading:\nBasic Kinematics of Constrained Rigid Bodies (Carnegie Mellon): https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt4.html\nKinematic pair (Wikipedia): https://en.wikipedia.org/wiki/Kinematic_pair\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "cylindrical joint",
       "robotics",
@@ -72,7 +72,7 @@
   {
     "film": "films/spherical.mp4",
     "title": "Spherical Joint (Ball Joint) | Robotics in Motion",
-    "description": "A spherical joint is a ball in a socket. It turns about three axes, so it has 3 degrees of freedom: first one after the other, then all together. The human hip works in a similar way.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "description": "A spherical joint is a ball in a socket. It turns about three axes, so it has 3 degrees of freedom: first one after the other, then all together. The human hip works in a similar way.\n\nSources and further reading:\nBasic Kinematics of Constrained Rigid Bodies (Carnegie Mellon): https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt4.html\nKinematic pair (Wikipedia): https://en.wikipedia.org/wiki/Kinematic_pair\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "spherical joint",
       "ball joint",
@@ -90,7 +90,7 @@
   {
     "film": "films/planar.mp4",
     "title": "Planar Joint | Robotics in Motion",
-    "description": "A planar joint slides in two directions on a plane and turns about the axis that stands upright on it. It has 3 degrees of freedom: x, y and φ, like a book that you push around on a table.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "description": "A planar joint slides in two directions on a plane and turns about the axis that stands upright on it. It has 3 degrees of freedom: x, y and φ, like a book that you push around on a table.\n\nSources and further reading:\nBasic Kinematics of Constrained Rigid Bodies (Carnegie Mellon): https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt4.html\nKinematic pair (Wikipedia): https://en.wikipedia.org/wiki/Kinematic_pair\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "planar joint",
       "robotics",

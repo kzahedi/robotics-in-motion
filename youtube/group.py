@@ -16,7 +16,8 @@ def texts(group, films):
     for n, title in group["parts"]:
         chapters.append(f"{int(t + .5) // 60}:{int(t + .5) % 60:02d} {title}"); t += long(part(n)); text = films[n]["description"].split(END)[0].strip(); body.append(f"{title.upper()}\n{text}")
     rest = END + films[group["parts"][0][0]]["description"].split(END)[1].replace(" The film loops without a jump.", "")
-    d = "\n\n".join([group["intro"], "\n".join(chapters), *body, rest])
+    sources = ["Sources and further reading:\n" + "\n".join(group["sources"])] if "sources" in group else []
+    d = "\n\n".join([group["intro"], "\n".join(chapters), *body, *sources, rest])
     if len(d.encode()) > 5000 or "<" in d or ">" in d: sys.exit(f"{group['film']}: YouTube does not take this description ({len(d.encode())} bytes, at most 5000, no < or >).")
     return d
 

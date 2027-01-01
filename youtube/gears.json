@@ -2,7 +2,7 @@
   {
     "film": "films/spur.mp4",
     "title": "Spur Gears | Robotics in Motion",
-    "description": "Two spur gears with 12 and 24 teeth. The small gear drives the large one, which turns half as fast with twice the torque (without friction).\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "description": "Two spur gears with 12 and 24 teeth. The small gear drives the large one, which turns half as fast with twice the torque (without friction).\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nSources and further reading:\nGear (Wikipedia): https://en.wikipedia.org/wiki/Gear\nGear train (Wikipedia): https://en.wikipedia.org/wiki/Gear_train\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "spur gear",
       "gear ratio",
@@ -18,7 +18,7 @@
   {
     "film": "films/rack.mp4",
     "title": "Rack and Pinion | Robotics in Motion",
-    "description": "A pinion turns and a rack slides: turning becomes sliding. One full turn would move the rack by the circumference of the pinion's pitch circle.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "description": "A pinion turns and a rack slides: turning becomes sliding. One full turn would move the rack by the circumference of the pinion's pitch circle.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nSources and further reading:\nRack and pinion (Wikipedia): https://en.wikipedia.org/wiki/Rack_and_pinion\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "rack and pinion",
       "linear motion",
@@ -33,7 +33,7 @@
   {
     "film": "films/planetary_cases.mp4",
     "title": "Planetary Gear: One Gear, Three Ratios | Robotics in Motion",
-    "description": "A planetary gear has three parts that can turn: sun (12 teeth), carrier and ring (36 teeth). Which one you hold decides what the gear does.\n\nRing held, sun drives: the carrier turns, 4 : 1, same direction\nCarrier held, sun drives: the ring turns, 3 : 1, backwards\nSun held, ring drives: the carrier turns, 1.33 : 1, same direction\n\nOrange drives, yellow is driven, steel is held. Classic automatic gearboxes change gear this way: brakes and clutches hold or connect different parts.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "description": "A planetary gear has three parts that can turn: sun (12 teeth), carrier and ring (36 teeth). Which one you hold decides what the gear does.\n\nRing held, sun drives: the carrier turns, 4 : 1, same direction\nCarrier held, sun drives: the ring turns, 3 : 1, backwards\nSun held, ring drives: the carrier turns, 1.33 : 1, same direction\n\nOrange drives, yellow is driven, steel is held. Classic automatic gearboxes change gear this way: brakes and clutches hold or connect different parts.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nSources and further reading:\nEpicyclic gearing (Wikipedia): https://en.wikipedia.org/wiki/Epicyclic_gearing\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "planetary gear",
       "epicyclic gear",
@@ -58,7 +58,7 @@
   {
     "film": "films/bevel.mp4",
     "title": "Bevel Gears | Robotics in Motion",
-    "description": "Two bevel gears with 12 and 24 teeth. Their axes meet at 90 degrees, so the rotation changes its direction, at half the speed.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "description": "Two bevel gears with 12 and 24 teeth. Their axes meet at 90 degrees, so the rotation changes its direction, at half the speed.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nSources and further reading:\nBevel gear (Wikipedia): https://en.wikipedia.org/wiki/Bevel_gear\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "bevel gear",
       "gear ratio",
@@ -74,7 +74,7 @@
   {
     "film": "films/worm.mp4",
     "title": "Worm Gear | Robotics in Motion",
-    "description": "A worm with one thread drives a wheel with 36 teeth: 36 turns of the worm for one turn of the wheel. The thread is so flat (about 6 degrees) that friction normally stops the wheel from turning the worm. Vibration or very good lubrication can reduce this effect.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "description": "A worm with one thread drives a wheel with 36 teeth: 36 turns of the worm for one turn of the wheel. The thread is so flat (about 6 degrees) that friction normally stops the wheel from turning the worm. Vibration or very good lubrication can reduce this effect.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nSources and further reading:\nWorm drive (Wikipedia): https://en.wikipedia.org/wiki/Worm_drive\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "worm gear",
       "worm drive",
@@ -90,7 +90,7 @@
   {
     "film": "films/harmonic_cases.mp4",
     "title": "Harmonic Drive (Strain Wave Gear): One Gear, Three Ratios | Robotics in Motion",
-    "description": "In a harmonic drive, an oval presses a thin toothed ring (40 teeth) into an outer ring (42 teeth). Which part you hold decides what the gear does.\n\nOuter ring held, oval drives: the thin ring turns, 20 : 1, backwards\nThin ring held, oval drives: the outer ring turns, 21 : 1, same direction\nOval held, thin ring drives: the outer ring turns, 1.05 : 1, same direction\n\nOrange drives, yellow is driven, steel is held. Real drives have many more teeth and higher ratios. This principle is used in the joints of many robot arms.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
+    "description": "In a harmonic drive, an oval presses a thin toothed ring (40 teeth) into an outer ring (42 teeth). Which part you hold decides what the gear does.\n\nOuter ring held, oval drives: the thin ring turns, 20 : 1, backwards\nThin ring held, oval drives: the outer ring turns, 21 : 1, same direction\nOval held, thin ring drives: the outer ring turns, 1.05 : 1, same direction\n\nOrange drives, yellow is driven, steel is held. Real drives have many more teeth and higher ratios. This principle is used in the joints of many robot arms.\n\nThe tooth shapes are calculated, so the teeth mesh without cutting into each other.\n\nSources and further reading:\nStrain wave gearing (Wikipedia): https://en.wikipedia.org/wiki/Strain_wave_gearing\n\nRobotics in Motion shows the core concepts of robotics in short films. Models and code: https://github.com/kzahedi/robotics-in-motion\n\nMade with Blender. The film loops without a jump.\n\nLicense: CC BY 4.0, please credit Keyan Ghazi-Zahedi: https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "harmonic drive",
       "strain wave gear",
